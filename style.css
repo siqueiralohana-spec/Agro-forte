@@ -1,0 +1,167 @@
+/* RESET E BASE */
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background:#f4fdf4;
+    color:#333;
+    line-height:1.6;
+}
+
+/* HEADER */
+header {
+    background:linear-gradient(90deg,#2e7d32,#66bb6a);
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+header h1 {
+    font-size:2.5rem;
+}
+
+header p {
+    margin-top:10px;
+    font-size:1.2rem;
+}
+
+/* BANNER */
+.banner {
+    text-align:center;
+    padding:60px 20px;
+    background:#e8f5e9;
+}
+
+.banner h2 {
+    font-size:2rem;
+    color:#2e7d32;
+    margin-bottom:20px;
+}
+
+.banner p {
+    margin-bottom:30px;
+    font-size:1.1rem;
+}
+
+button {
+    background:#2e7d32;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:1rem;
+    transition:0.3s;
+}
+
+button:hover {
+    background:#1b5e20;
+}
+
+/* SEÇÃO SOBRE */
+.sobre {
+    padding:50px 20px;
+    text-align:center;
+}
+
+.sobre h2 {
+    color:#2e7d32;
+    margin-bottom:20px;
+}
+
+/* CARDS */
+.cards {
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    padding:50px 20px;
+}
+
+.card {
+    background:white;
+    width:260px;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.card h3 {
+    color:#2e7d32;
+    margin-bottom:15px;
+}
+
+/* CONTADOR */
+.contador {
+    text-align:center;
+    padding:50px 20px;
+    background:#e8f5e9;
+}
+
+#numero {
+    font-size:3rem;
+    color:#2e7d32;
+    margin:20px 0;
+}
+
+/* DEPOIMENTOS */
+.depoimentos {
+    padding:50px 20px;
+    text-align:center;
+}
+
+.depoimento {
+    background:white;
+    padding:20px;
+    margin:20px auto;
+    max-width:600px;
+    border-left:6px solid #2e7d32;
+    border-radius:8px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+.depoimento span {
+    display:block;
+    margin-top:10px;
+    font-weight:bold;
+}
+
+/* CONTATO */
+.contato {
+    padding:50px 20px;
+    text-align:center;
+}
+
+.contato form {
+    max-width:500px;
+    margin:20px auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.contato input, .contato textarea {
+    padding:12px;
+    border-radius:6px;
+    border:1px solid #ccc;
+    width:100%;
+    font-size:1rem;
+}
+
+.contato button {
+    width:50%;
+    margin:auto;
+}
+
+/* FOOTER */
+footer {
+    background:#2e7d32;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
